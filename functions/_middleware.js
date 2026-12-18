@@ -4,7 +4,7 @@
 //  2. Legacy files removed from the repo (handoff/, README.md) and repo-only folders
 //     (tools/, functions/) answer 404
 //     even if an older cached copy still exists.
-const LEGACY = /^\/(handoff(\/|$)|README\.md$|tools(\/|$)|functions(\/|$))/i;
+const LEGACY = /^\/(handoff(\/|$)|README\.md$|CLAUDE\.md$|tools(\/|$)|functions(\/|$))/i;
 
 export async function onRequest({ request, next, env }) {
   const url = new URL(request.url);
